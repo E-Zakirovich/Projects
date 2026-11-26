@@ -13,6 +13,8 @@
 12. Bounding box quality checker with intersection over unit. Codebase is [here](https://github.com/E-Zakirovich/bbox-quality-checker)
 13. Employee tracker with YOLO and openCV. Codebase is [here](https://github.com/E-Zakirovich/object-detection-in-office)
 14. Phone Defect Classification. Codebase is [here](https://github.com/E-Zakirovich/phone-defect-classification)
+
+    
 Follow for my accounts on [Instagram](https://www.instagram.com/azamatzakirovch/), [Facebook](https://www.facebook.com/azamatzakirovch/), [X](https://x.com/azamatzakirovch), [Leetcode](https://leetcode.com/u/azamatzakirovch/), [Linedin](https://www.linkedin.com/in/azamatzakirovch/), [GitHub](https://github.com/E-Zakirovich), [Medium](https://medium.com/@azamatzakirovch), [Research Gate](https://www.researchgate.net/profile/Azamat-Zakirovich?ev=hdr_xprf). 
 
  Better write via [email](mailto:a.eshqoziyev@newuu.uz) or [telegram](https://t.me/azamatzakirovch).
