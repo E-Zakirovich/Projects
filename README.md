@@ -4,4 +4,4 @@
     
 Mostly you can find me on [X](https://x.com/azamatzakirovch) or [Linedin](https://www.linkedin.com/in/azamatzakirovch/)
 
- Better write via [email](mailto:a.eshqoziyev@newuu.uz) for official requests. [Telegram](https://t.me/azamatzakirovch) is for quick chat.
+ Better write via [email](mailto:a.eshqoziyev@newuu.uz) for official requests. [Telegram](https://t.me/azamatzakirovich) is for quick chat.
