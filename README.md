@@ -20,7 +20,7 @@
 # Data Analytics & Web
 1. **Hogwarts Data Analytics** — Analytics project for [Hogwarts School](https://www.instagram.com/hogwarts_newuu/). [Code](https://github.com/E-Zakirovich/Hogwarts) | [App](https://hogwarts.streamlit.app)
 2. **Resit Exam Data Visualization** — Data visualization project on resit exam students. [Code](https://github.com/E-Zakirovich/Resit) | [App](https://newuu-resit-exam-data-visualisation.streamlit.app)
-3. **Personal Website** — Portfolio site built by Azamat. [Live Site](https://azamat-kappa.vercel.app) | [Code](https://github.com/E-Zakirovich/azamatdotcom)
+3. **Personal Website** — Portfolio site built by Azamat. [Live Site](https://azamatdotcom.vercel.app) | [Code](https://github.com/E-Zakirovich/azamatdotcom)
 
 ---
 
