@@ -6,6 +6,7 @@
 5. **Brain Tumor Classification** — Deep learning classification project in a team repository. [Code](https://github.com/E-Zakirovich/deep-learning-group-project)
 6. **Animal Detection with PyTorch** — Vision detection/classification project built with PyTorch. [Code](https://github.com/E-Zakirovich/animal-detection)
 7. **Medicinal Flower Classification** — Vision classification project built with PyTorch. [Code](https://github.com/E-Zakirovich/medicinal-flower-classification)
+8. **Identification in changes from satellite images** with a help of PyTorch. [Code](https://github.com/E-Zakirovich/satellite-change-detection)
 
 ### Work in Progress (CV)
 * **Drone Detection (YOLOv8n)** — Object detection for localizing drones; in progress. [Code](https://github.com/E-Zakirovich/drone-detection)
